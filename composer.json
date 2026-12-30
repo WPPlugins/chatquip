@@ -1,0 +1,23 @@
+{
+	"name": "chatquip/chatquip",
+	"description": "ChatQuip – AI Website Assistant, built with React.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "srsean19"
+		}
+	],
+	"require": {
+		"php": ">=8.0",
+		"smalot/pdfparser": "^2.14"
+	},
+	"config": {
+		"platform": {
+			"php": "8.0.0"
+		},
+		"sort-packages": true
+	},
+	"minimum-stability": "stable",
+	"prefer-stable": true
+}
